@@ -2,40 +2,59 @@
 
 ### 基础知识
 > 了解HashMap、HashTable、ConcurrentHashmap的区别与实现(*必须掌握HashMap*)
+
 >> 了解hashMap的实现原理，了解hash碰撞原理，了解hashmap在扩容时出现线程不安全的原因。
+
 > 了解List、ArrayList、LinkList、Set、vector的区别
+
 > 参数的值传递与地址传递
+
 > 掌握阻塞队列与非阻塞队列的区别与应用场景
 
 ### maven
 > 了解install、package、deploy的区别
+
 > 了解maven的生命周期
 
 ### 多线程
 ** 建议阅读多线程方面的书籍 **
 > 了解多线程如何发生并发问题
+
 > 了解实现锁的方法
->> synchronized锁的形式，类锁、对象锁的区别与并发的现象。
->> 了解Lock、ReentrantLock、ReentrantReadWriteLock
->> 掌握如何使用synchronized与Lock锁
->> 掌握可重入锁与非可重入锁的概念
->> 掌握公平锁与非公平锁的概念，并区别synchronized与Lock能否实现公平锁，如何实现
->> 了解学习java.concurrent包
+
+> synchronized锁的形式，类锁、对象锁的区别与并发的现象。
+
+> 了解Lock、ReentrantLock、ReentrantReadWriteLock
+
+> 掌握如何使用synchronized与Lock锁
+
+> 掌握可重入锁与非可重入锁的概念
+
+> 掌握公平锁与非公平锁的概念，并区别synchronized与Lock能否实现公平锁，如何实现
+
+> 了解学习java.concurrent包
 
 ### 设计模式
 > 介绍几种自己熟悉或使用到的设计模式
+
 > 掌握单例模式，必须能写出一个完美的单例模式的代码
+
 > 了解代理模式
 
 ### mysql
 > mybatis中${param1}与#{param1}的区别，采用方式及原因
+
 > 如何排查慢sql
+
 > 如何优化慢sql
+
 > 了解索引实现的原理
+
 > 了解悲观锁与乐观锁，了解如何实现乐观锁及优缺点
 
 ### nosql数据库
 > 掌握redis的几种数据类型
+
 > 了解redis的hashmap如何实现
 > 了解redis的生存时间
 > 了解redis的SortSet怎么实现排序
