@@ -13,6 +13,8 @@
 
 > 了解堆、栈的基本实现原理
 
+> 了解下jdk1.8后的新特性，尤其lambda表达式
+
 ### maven
 > 了解install、package、deploy的区别
 
